@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">칠판 점검 도구</string>
+    <string name="device_admin_label">칠판 점검 도구 기기 관리자</string>
+    <string name="device_admin_description">학교 전자칠판에서 화면 잠금 등 선택적 관리 및 설정 변경 기능을 사용할 때 필요한 권한이에요.</string>
+</resources>

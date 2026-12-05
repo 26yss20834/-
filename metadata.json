@@ -1,0 +1,6 @@
+{
+  "name": "칠판 점검 도구",
+  "description": "학교 전자칠판의 소리, 화면, 네트워크, 터치/USB, 메모리, 시스템을 점검하고 교실 PC와 연동해 진단하는 순수 Java 안드로이드 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
